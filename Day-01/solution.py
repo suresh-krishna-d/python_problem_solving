@@ -5,4 +5,12 @@ count_data = {}
 for num in data:
     count_data[num] = count_data.get(num,0) + 1
 
-print(count_data)
+print('Using Dictionary --> ', count_data)
+
+# In one line code
+
+from collections import Counter
+
+count_data = Counter(data)
+
+print('Using Counter -->  ',count_data)
